@@ -17,7 +17,35 @@ Interested in data analysis, applied statistics, and data-driven problem solving
 
 ## Projects
 
-### 1. NBA Claim Lab — Did High-Scoring Players Become More Common?
+### 1. Semester Project — Unemployment and Consumption Growth (CISC7204, Class C · Team 04)
+
+**Status:** Completed (team role: Analyst)
+
+**Research question:** Is higher unemployment associated with weaker nominal
+personal consumption expenditure (PCE) growth across U.S. states, and how does
+the pattern differ by period? The main panel covers 50 states plus the District
+of Columbia, 2000–2024 — **1,275 state-years**.
+
+**Findings:** A consistent negative association (Pearson **r = −0.4543**,
+pooled OLS slope **−0.6403**, **R² = 0.2063**). Within-state correlations are
+negative in **all 51 jurisdictions**, and the slope is steeper during the
+**2008–09 crisis (−0.8815)** and the **2020–21 pandemic (−2.2598)** than in
+normal periods (−0.3601). Robustness checks include bootstrap confidence
+intervals, two-way cluster-robust standard errors and permutation tests.
+Estimates describe association, not causality.
+
+**Visualization:**
+
+![Unemployment rate vs PCE growth, pooled scatter with OLS fit](https://raw.githubusercontent.com/PuGuanhua/cisc7204-Class_C-Team_04/main/figures/fig08_scatter_core.png)
+
+*Pooled state-year scatter with OLS fit; the archive contains eleven figures in total.*
+
+**Repository (fully reproducible archive):**
+[github.com/PuGuanhua/cisc7204-Class_C-Team_04](https://github.com/PuGuanhua/cisc7204-Class_C-Team_04)
+— executed notebook, unchanged source datasets, processed panel, eleven figures,
+statistical results, codebook, reproduction runner and checksums.
+
+### 2. NBA Claim Lab — Did High-Scoring Players Become More Common?
 
 **Status:** Completed
 
@@ -39,4 +67,23 @@ relaxing the games-played cutoff from 40 to 20, though it is not perfectly linea
 
 ---
 
-_Last updated: October 2026_
+## Coursework
+
+### CISC7204 Assignment 01 — Data Science Workflow (Modules 01–06)
+
+Executed notebooks covering importing data sets, data wrangling, exploratory
+data analysis, model development, model evaluation and refinement, and a final
+house-price analytics project, applied to used-car, laptop, insurance and
+house-price datasets. The notebooks are hosted in this portfolio repository.
+
+**Repository:** [github.com/PuGuanhua/data-science-portfolio](https://github.com/PuGuanhua/data-science-portfolio)
+
+### CISC7204 Assignment 02 — Module Work (Modules 1–5)
+
+Coursework organised by module in a dedicated public repository.
+
+**Repository:** [github.com/PuGuanhua/CISC7204-mc644061-2026GitHub](https://github.com/PuGuanhua/CISC7204-mc644061-2026GitHub)
+
+---
+
+_Last updated: November 2026_
