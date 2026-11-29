@@ -3,15 +3,20 @@
 Student at the **University of Macau**.
 Interested in data analysis, applied statistics, and data-driven problem solving.
 
+**GitHub:** [github.com/PuGuanhua](https://github.com/PuGuanhua) ·
+**Contact:** via GitHub — open an issue on any repository below, or use the
+contact details on my GitHub profile.
+
 ---
 
 ## Technical skills
 
-- **Languages:** Python, SQL
-- **Libraries:** pandas, NumPy, Matplotlib, Seaborn, scikit-learn
+- **Languages:** Python (used in all projects below); SQL (coursework)
+- **Libraries:** pandas, NumPy, Matplotlib (used in all projects below);
+  Seaborn, scikit-learn (coursework)
 - **Tools:** Jupyter Notebook, Git / GitHub, VS Code
 - **Foundations:** exploratory data analysis, data cleaning, data visualization,
-  basic statistics and experimental design
+  statistical inference (OLS, bootstrap, permutation tests, Wilson intervals)
 
 ---
 
@@ -55,13 +60,20 @@ from 2015-16 to 2024-25?
 
 **Findings:** The share roughly doubled, from **7.04% in 2015-16** to
 **14.92% in 2024-25**, peaking at **18.12% in 2022-23**. The trend is robust to
-relaxing the games-played cutoff from 40 to 20, though it is not perfectly linear.
+relaxing the games-played cutoff from 40 to 20. After peer review, Wilson 95%
+confidence intervals were added: 2015-16 **[4.60, 10.63]** vs 2024-25
+**[11.30, 19.43]** — non-overlapping intervals, so the increase holds as a
+statistical claim, not just eyeballing.
+
+**Limitation:** The dataset has no usage rate, possessions, age or
+opponent-strength fields, so the analysis cannot explain *why* scoring rose;
+a group-level trend also does not prove individual players improved.
 
 **Visualization:**
 
-![Share of eligible NBA player-seasons averaging 20+ PPG by season](https://raw.githubusercontent.com/PuGuanhua/data-science-project/main/nba_share_trend.png)
+![Share of eligible NBA player-seasons averaging 20+ PPG by season, with Wilson 95% confidence intervals](https://raw.githubusercontent.com/PuGuanhua/data-science-project/main/nba_share_trend.png)
 
-*Blue: 40-game cutoff; Orange: 20-game cutoff (sensitivity check).*
+*Blue: 40-game cutoff; Orange: 20-game cutoff (sensitivity check). Error bars: Wilson 95% confidence intervals.*
 
 **Repository:** [github.com/PuGuanhua/data-science-project](https://github.com/PuGuanhua/data-science-project)
 
