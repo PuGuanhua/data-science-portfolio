@@ -98,4 +98,12 @@ Coursework organised by module in a dedicated public repository.
 
 ---
 
+## Peer review
+
+This portfolio was reviewed by a classmate (Chen Weilin, mc664421) on
+2026-11-30. The feedback and the improvements made in response, with commit
+links, are recorded in [FEEDBACK.md](FEEDBACK.md).
+
+---
+
 _Last updated: November 2026_
